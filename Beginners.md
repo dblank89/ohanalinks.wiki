@@ -1,4 +1,4 @@
-Don't forget about Trailhead!
+<p><strong>Don't forget about Trailhead!</strong></p>
 
-Ohana Slack: https://meighanrockssf.com/2019/04/02/salesforce-ohana-slack/
-Salesforce Ben (Dave's Personal favorite blog):https://www.salesforceben.com/
+<p>Ohana Slack: https://meighanrockssf.com/2019/04/02/salesforce-ohana-slack/</p>
+<p>Salesforce Ben (Dave's Personal favorite blog):https://www.salesforceben.com/</p>
