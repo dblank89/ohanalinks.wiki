@@ -1,1 +1,1 @@
-<p><strong>Welcome to the ohanalinks wiki!</p></strong>
+<p><strong>Welcome to the OhanaLinks wiki!</p></strong>
