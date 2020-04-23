@@ -7,3 +7,5 @@
 ### Mentoring
 <p><a href="https://www.veterati.com/">Veterati</a> </p>
 
+### Inspiration!
+<p><a href="https://medium.com/inside-the-salesforce-ecosystem/what-a-naval-flight-officer-turned-solution-architect-can-teach-us-about-goal-setting-eedccc8dbdc4">Heard of David Scott Nava?</a> </p>
