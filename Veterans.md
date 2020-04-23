@@ -1,4 +1,4 @@
-# Salesforce Military should be your first stop if you're a veteran!
+## Salesforce Military should be your first stop if you're a veteran!
 
 ### Getting Started
 <p><a href="https://veterans.force.com/s/">Salesforce Military</a> </p>
