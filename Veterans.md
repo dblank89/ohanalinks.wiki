@@ -1,5 +1,9 @@
-Salesforce Military should be your first stop if you're a veteran!
+# Salesforce Military should be your first stop if you're a veteran!
 
-Salesforce Military: https://veterans.force.com/s/
-Veterati: https://www.veterati.com/
-Merivis: https://merivis.org/
+### Getting Started
+<p><a href="https://veterans.force.com/s/">Salesforce Military</a> </p>
+<p><a href="https://merivis.org/">Merivis</a> </p>
+
+### Mentoring
+<p><a href="https://www.veterati.com/">Veterati</a> </p>
+
