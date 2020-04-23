@@ -1,6 +1,6 @@
 # Agile
 
 
-# Scrum
+## Scrum
 
-# Kanban
+## Kanban
