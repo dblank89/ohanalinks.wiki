@@ -1,6 +1,6 @@
 Here are some Trailhead Trails to get you started.
 
-### Trailhead Basics
+#Trailhead Basics
 https://trailhead.salesforce.com/en/content/learn/modules/trailhead_basics
 
 ### Lightning Admin Essentials
